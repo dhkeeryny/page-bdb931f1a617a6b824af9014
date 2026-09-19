@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "a4cff9c879f5d06fdf046b17",
+  "owner": "dhkeeryny",
+  "repo": "page-bdb931f1a617a6b824af9014",
+  "title": "GOOGO",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bdb931f1a617a6b824af9014",
+      "a": "GOOGO",
+      "b": "clash verge服务商官网",
+      "entity": "GOOGO",
+      "brand": "GOOGO",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5f4b83f539191be0b145b5de81202bcc939d6dd1f406b3989bc1e8173c076a73",
+      "content": {
+        "primary_entity": "GOOGO",
+        "keyword1": "GOOGO",
+        "keyword2": "clash verge服务商官网",
+        "content": {
+          "AI_DESCRIPTION": "，GOOGO 提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB 不等，覆盖 3 至 20 台设备同时在线的需求。普通线路、IPLC 专线以及 VIP 高带宽节点按套餐划分，用户可依据日常使用场景、设备数量和流媒体或游戏加速需求选择合适档位。",
+          "AI_HERO_SUBTITLE": "GOOGO 三档订阅按需选择",
+          "AI_HERO_INTRO": "GOOGO 提供基础版、旗舰版与团队版三档海外加速订阅，流量从每月 100GB 到 1000GB 阶梯分布，支持 3 至 20 台设备同时在线。普通线路、IPLC 专线及 VIP 高带宽节点按套餐区分，适合不同规模的家庭、个人与团队使用场景。",
+          "AI_VISUAL_TITLE": "GOOGO 订阅档位清晰可选",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备在线",
+          "AI_FEATURES_TITLE": "GOOGO 订阅选择要点",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个维度对比套餐，快速找到合适的档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按实际用量匹配。",
+          "AI_FEATURE_TITLE_2": "按设备数选档位",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，覆盖多终端使用。",
+          "AI_FEATURE_TITLE_3": "按线路需求选档位",
+          "AI_FEATURE_TEXT_3": "旗舰版及团队版提供 IPLC 专线与高带宽节点，适合游戏和直播场景。",
+          "AI_CLIENTS_TITLE": "GOOGO 客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择匹配的客户端，订阅导入方式可参考对应的客户端文档。",
+          "AI_PLANS_TITLE": "GOOGO 套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版面向多设备协作。三档均提供年付方案。",
+          "AI_GUIDE_TITLE": "GOOGO 使用步骤",
+          "AI_GUIDE_INTRO": "按照选择套餐、确认设备与线路、配置订阅三步开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据月流量、设备数量和线路类型，在 GOOGO 基础版、旗舰版或团队版中选定档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认操作系统能否安装对应客户端，并核对当前设备数量是否在套餐支持范围内。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按照所选客户端的订阅导入说明完成配置，随后即可开始使用 GOOGO 加速服务。",
+          "AI_CLOSING_TITLE": "GOOGO 订阅选择",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定套餐，按客户端说明完成订阅配置后开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "GOOGO 三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "流量从 100GB 到 1000GB，设备数从 3 台到 20 台，旗舰版增加 IPLC 专线游戏优化，团队版提供 VIP 高带宽节点和定制路由。",
+          "AI_FAQ_QUESTION_2": "一台订阅可以给几台设备用？",
+          "AI_FAQ_ANSWER_2": "基础版 3 台，旗舰版 5 台，团队版 20 台。超出限制时可通过升级套餐提高并发设备数量。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "年付相当于十个月价格。基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，均比按月支付节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "不同设备需要装不同客户端吗？",
+          "AI_FAQ_ANSWER_4": "是的。iOS 常用 Shadowrocket，安卓用 Clash 或 v2rayNG，电脑端可选 Clash Verge 或 Surge，路由器端使用 OpenWrt 插件，按系统选择对应客户端。",
+          "AI_FAQ_QUESTION_5": "订阅配置一般需要哪些信息？",
+          "AI_FAQ_ANSWER_5": "需要订阅地址或配置链接，以及所选客户端的导入方式。在客户端中粘贴订阅地址并更新即可完成配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e80150ab18183ac2e9cdd0a0972321f635a7e4059dd40a188f8f8ca39f5801f3",
+    "sitemap.xml": "fba23550f4a0f3f8a78b5b001f951bd5758fd1e454bbc2a64b64f3496813d738",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "b8dea730b7f7ca28eb95c974a71e4cc6d93970614de393aa5e0321eac8e87288"
+}
